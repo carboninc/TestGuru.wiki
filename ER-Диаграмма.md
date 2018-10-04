@@ -1,0 +1,2 @@
+## ER Диаграмма:
+![ER Диаграмма проекта TestGuru](https://4.downloader.disk.yandex.ru/disk/3ec66ffa4ae3d8ab0490072424974aef98558142ddcfcbd3d8a951497d12601e/5bb63176/_lKgSQXNvEpQVZZUInaME3W3H4PEjwKScScPxBDhRdMWAsY1SsE3vEhVUUGoM5Q78drbFADtfEzFubXCDBqk5A%3D%3D?uid=243510156&filename=TestGuru&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=22077&hid=e90a9629b58f7f5881726ce42e53deaf&media_type=image&tknv=v2&etag=0166f6f13d9f0a917d9def9e12d3ad2b)
